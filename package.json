@@ -1,0 +1,10 @@
+{
+  "name": "wrangler-host-rewrite-repro",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.90.0"
+  }
+}

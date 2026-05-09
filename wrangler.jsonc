@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "wrangler-host-rewrite-repro",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-05-09",
+  "routes": [
+    {
+      "pattern": "production.test",
+      "zone_name": "production.test",
+      "custom_domain": true
+    }
+  ]
+}
